@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "note": "key -> ipa 直链（仅官方开源 release）。站内 /a/<key>.ipa 由服务器代拉后流式下发；改完在后台 /admin/ipa 点「从 GitHub 同步」。空字符串 = 不启用。",
   "repo_pull_url": "https://raw.githubusercontent.com/udvdgd/xiaoshen/main/ipa/manifest.json",
   "items": {
@@ -17,6 +17,16 @@
     "ish": "https://github.com/ish-app/ish/releases/download/builds%2F494/iSH.ipa",
     "aidoku": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
     "yattee": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+    "trollfools": "https://github.com/Lessica/TrollFools/releases/download/v4.4-257/TrollFools_4.4-257.tipa",
+    "trollspeed": "https://github.com/Lessica/TrollSpeed/releases/download/v2.0-13/TrollSpeed_2.0-13.tipa",
+    "trollrecorder": "https://github.com/owngoal-dev/TrollRecorder/releases/download/v4.7.5-3677/TRApp_4.7.5-3677.tipa",
+    "trollapps": "https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa",
+    "airtroller": "https://github.com/sourcelocation/AirTroller/releases/download/1.1.1/AirTroller-1.1.1.tipa",
+    "trolltools": "https://github.com/sourcelocation/TrollTools/releases/download/3.0/TrollTools.tipa",
+    "dynamiccowts": "https://github.com/matteozappia/DynamicCowTS/releases/download/2.0/DynamicCowTS.tipa",
+    "trollagent": "https://github.com/zrrt/TrollAgent/releases/latest/download/TrollAgent.tipa",
+    "parcelpal": "https://github.com/Mac-XK/parcel-assistant/releases/download/v1.3.0/ParcelPal-1.3.0-ios15-unsigned.ipa",
+    "trollnonce": "https://github.com/opa334/TrollNonce/releases/download/1.1.2/TrollNonce.tipa",
     "telegram": "",
     "shadowrocket": "",
     "youtube": "",

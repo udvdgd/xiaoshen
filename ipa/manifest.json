@@ -1,11 +1,14 @@
 {
-  "version": 1,
-  "note": "key -> ipa 直链。站内 https://xn--kbtrk29wyou.vip/a/<key>.ipa 会 302 到这里；改完在后台 /admin/ipa 点「从 GitHub 同步」。空字符串或不写 = 不启用。",
+  "version": 2,
+  "note": "key -> ipa ��链。站内 https://xn--kbtrk29wyou.vip/a/<key>.ipa 由服务器代拉后流式下发；改完在后台 /admin/ipa 点「从 GitHub 同步」。空字符串 = 不启用。",
   "repo_pull_url": "https://raw.githubusercontent.com/udvdgd/xiaoshen/main/ipa/manifest.json",
   "items": {
     "dopamine": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.tipa",
     "dopamine-roothide": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
     "trollinstallerx": "https://github.com/alfiecg24/TrollInstallerX/releases/download/1.0.3/TrollInstallerX.ipa",
+    "misaka": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa",
+    "altstore": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+    "sidestore": "https://github.com/SideStore/SideStore/releases/latest/download/SideStore.ipa",
     "telegram": "",
     "shadowrocket": "",
     "quantumultx": "",

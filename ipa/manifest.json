@@ -1,7 +1,6 @@
-```json
 {
   "version": 1,
-  "note": "key -> ipa 直链。站内 https://xn--kbtrk29wyou.vip/a/<key>.ipa 会 302 到这里；改完在后台 /admin/ipa 点「从 GitHub 同步」。空字符串表示不启用。",
+  "note": "key -> ipa 直链。站内 https://xn--kbtrk29wyou.vip/a/<key>.ipa 会 302 到这里；改完在后台 /admin/ipa 点「从 GitHub 同步」。空字符串或不写 = 不启用。",
   "repo_pull_url": "https://raw.githubusercontent.com/udvdgd/xiaoshen/main/ipa/manifest.json",
   "items": {
     "dopamine": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.tipa",
@@ -20,4 +19,3 @@
     "netflix": ""
   }
 }
-```
